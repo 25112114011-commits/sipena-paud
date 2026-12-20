@@ -1,0 +1,8 @@
+{
+  "name": "Remix SIPENA — Sistem Informasi Pemantauan Kemandirian Anak Usia Dini",
+  "description": "Sistem informasi pendidikan untuk membantu guru dan orang tua mengamati, menilai, mendokumentasikan, memantau, dan menstimulasi kemandirian anak usia dini (5–6 tahun / TK B).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
